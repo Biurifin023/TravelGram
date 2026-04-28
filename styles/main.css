@@ -1,13 +1,22 @@
 main {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 24px;
-  padding-block: 24px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(17.875rem, 1fr));
+  gap: 1.5rem;
+  padding-block: 1.5rem;
   
 }
 
 main img {
-  width: 286px;
-  height: 286px;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
+}
+
+@media (max-width: 30rem) {
+  main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    padding-block: 1rem;
+  }
 }
